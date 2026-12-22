@@ -1,0 +1,9 @@
+parameters:
+    level: 10
+    phpVersion: 80300
+    paths:
+        - .
+    bootstrapFiles:
+        - ../../../../vendor/autoload.php
+    scanFiles:
+        - Test/phpstan/generated/EventInterfaceFactory.stub

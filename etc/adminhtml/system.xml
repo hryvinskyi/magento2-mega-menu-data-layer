@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright (c) 2026. Volodymyr Hryvinskyi. All rights reserved.
+ * Author: Volodymyr Hryvinskyi <volodymyr@hryvinskyi.com>
+ * GitHub: https://github.com/hryvinskyi
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <!-- The note under the menu's own setting, naming the module that pushes the event -->
+        <section id="hryvinskyi_mega_menu">
+            <group id="clicks">
+                <field id="data_layer" translate="label comment">
+                    <comment>Pushes a menu_click event with the title, the place in the menu and the version through the GA4 Data Layer module, under the same consent.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
