@@ -1,0 +1,1 @@
+"Pushes a menu_click event with the title, the place in the menu and the version through the GA4 Data Layer module, under the same consent.","Nosūta menu_click notikumu ar nosaukumu, vietu izvēlnē un versiju caur GA4 Data Layer moduli ar tādu pašu piekrišanu."

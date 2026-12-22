@@ -1,0 +1,1 @@
+"Pushes a menu_click event with the title, the place in the menu and the version through the GA4 Data Layer module, under the same consent.","Envía un evento menu_click con el título, el lugar en el menú y la versión a través del módulo GA4 Data Layer, con el mismo consentimiento."
